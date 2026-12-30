@@ -1,5 +1,7 @@
 # GBP MAA Skills
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Claude skills for the weekly **Google Business Profile** report for local service businesses, using the MAA framework: **Metrics → Analysis → Action**. One skill runs the analysis; the other renders the client-facing page. A read-only MCP server and a Pipedream proxy give the skills live data from Google with no warehouse.
 
 The methodology is Dennis Yu's Local Service Spotlight approach; the skills mirror the `ga4-website-maa` / `ga4-client-view` pair so a client gets one product across channels.
